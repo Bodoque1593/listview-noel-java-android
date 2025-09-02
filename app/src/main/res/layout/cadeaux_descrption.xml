@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="100dp">
+
+    <!-- Nombre del producto -->
+    <TextView
+        android:id="@+id/nombreproductlist1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Cadeaux:"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="8dp" />
+
+    <!-- Tipo del producto -->
+    <TextView
+        android:id="@+id/tipoproductlist1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Type de Cadeaux"
+        app:layout_constraintTop_toBottomOf="@id/nombreproductlist1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="8dp" />
+
+    <!-- Descripción del producto -->
+    <TextView
+        android:id="@+id/descriptionprolist1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        app:layout_constraintTop_toBottomOf="@id/tipoproductlist1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="8dp" />
+
+    <!-- Precio o nombre del usuario -->
+    <TextView
+        android:id="@+id/precioproductlist1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Nom Enfant:"
+        app:layout_constraintTop_toBottomOf="@id/descriptionprolist1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
